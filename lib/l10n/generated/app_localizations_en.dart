@@ -4230,4 +4230,74 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get modelAnswer => 'Model answer';
+
+  @override
+  String get skillWriting => 'Writing';
+
+  @override
+  String get skillConversation => 'Conversation';
+
+  @override
+  String get statsTitle => 'Statistics';
+
+  @override
+  String get statTotalXp => 'Total XP';
+
+  @override
+  String get statStreak => 'Streak days';
+
+  @override
+  String get statLessons => 'Lessons completed';
+
+  @override
+  String get statWords => 'Words learned';
+
+  @override
+  String weeklyChartDay(String day, int xp) {
+    return '$day: $xp XP';
+  }
+
+  @override
+  String get skillsTitle => 'Progress by skill';
+
+  @override
+  String skillsSubtitle(String level) {
+    return 'What you have completed at level $level';
+  }
+
+  @override
+  String get badgeFirstLessonHow => 'Finish your first lesson.';
+
+  @override
+  String get badgeStreak7How => 'Study 7 days in a row.';
+
+  @override
+  String get badgeStreak30How => 'Study 30 days in a row.';
+
+  @override
+  String get badgeWords100How => 'Learn 100 words from the lessons.';
+
+  @override
+  String get badgeWords500How => 'Learn 500 words from the lessons.';
+
+  @override
+  String get badgeFirstReadingHow => 'Read a text and pass its questions.';
+
+  @override
+  String badgeLevelHow(String level, int percent) {
+    return 'Pass all the $level level exams with an average of at least $percent%.';
+  }
+
+  @override
+  String get profilePlanTitle => 'My plan and my level';
+
+  @override
+  String get settingsTitle => 'Settings';
+
+  @override
+  String get motionTitle => 'Animations';
+
+  @override
+  String get motionSubtitle =>
+      'Progress and reward animations. Turn them off for a calmer screen.';
 }

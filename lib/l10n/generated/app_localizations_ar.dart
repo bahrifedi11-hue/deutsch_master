@@ -4274,4 +4274,74 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get modelAnswer => 'إجابة نموذجية';
+
+  @override
+  String get skillWriting => 'الكتابة';
+
+  @override
+  String get skillConversation => 'المحادثة';
+
+  @override
+  String get statsTitle => 'الإحصائيات';
+
+  @override
+  String get statTotalXp => 'مجموع نقاط XP';
+
+  @override
+  String get statStreak => 'أيام السلسلة';
+
+  @override
+  String get statLessons => 'الدروس المكتملة';
+
+  @override
+  String get statWords => 'الكلمات التي تعلّمتها';
+
+  @override
+  String weeklyChartDay(String day, int xp) {
+    return '$day: $xp XP';
+  }
+
+  @override
+  String get skillsTitle => 'تقدّم كل مهارة';
+
+  @override
+  String skillsSubtitle(String level) {
+    return 'ما أكملته في مستوى $level';
+  }
+
+  @override
+  String get badgeFirstLessonHow => 'أكمل درسك الأول.';
+
+  @override
+  String get badgeStreak7How => 'تعلّم 7 أيام متتالية.';
+
+  @override
+  String get badgeStreak30How => 'تعلّم 30 يوماً متتالية.';
+
+  @override
+  String get badgeWords100How => 'تعلّم 100 كلمة من مفردات الدروس.';
+
+  @override
+  String get badgeWords500How => 'تعلّم 500 كلمة من مفردات الدروس.';
+
+  @override
+  String get badgeFirstReadingHow => 'اقرأ نصاً وانجح في أسئلته.';
+
+  @override
+  String badgeLevelHow(String level, int percent) {
+    return 'انجح في كل الامتحانات الشاملة لمستوى $level بمعدّل $percent% على الأقل.';
+  }
+
+  @override
+  String get profilePlanTitle => 'خطتي ومستواي';
+
+  @override
+  String get settingsTitle => 'الإعدادات';
+
+  @override
+  String get motionTitle => 'الحركات';
+
+  @override
+  String get motionSubtitle =>
+      'حركات التقدّم والمكافآت. أوقفها إن أردت شاشة أهدأ.';
 }

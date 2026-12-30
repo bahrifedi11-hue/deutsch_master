@@ -3336,5 +3336,53 @@
   "speakingShowModelWithout": "أظهر الإجابة النموذجية بلا تسجيل",
   "speakingChecklist": "راجع إجابتك",
   "speakingUnscored": "تراجعها بنفسك",
-  "modelAnswer": "إجابة نموذجية"
+  "modelAnswer": "إجابة نموذجية",
+  "skillWriting": "الكتابة",
+  "skillConversation": "المحادثة",
+  "statsTitle": "الإحصائيات",
+  "statTotalXp": "مجموع نقاط XP",
+  "statStreak": "أيام السلسلة",
+  "statLessons": "الدروس المكتملة",
+  "statWords": "الكلمات التي تعلّمتها",
+  "weeklyChartDay": "{day}: {xp} XP",
+  "@weeklyChartDay": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "xp": {
+        "type": "int"
+      }
+    }
+  },
+  "skillsTitle": "تقدّم كل مهارة",
+  "skillsSubtitle": "ما أكملته في مستوى {level}",
+  "@skillsSubtitle": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "badgeFirstLessonHow": "أكمل درسك الأول.",
+  "badgeStreak7How": "تعلّم 7 أيام متتالية.",
+  "badgeStreak30How": "تعلّم 30 يوماً متتالية.",
+  "badgeWords100How": "تعلّم 100 كلمة من مفردات الدروس.",
+  "badgeWords500How": "تعلّم 500 كلمة من مفردات الدروس.",
+  "badgeFirstReadingHow": "اقرأ نصاً وانجح في أسئلته.",
+  "badgeLevelHow": "انجح في كل الامتحانات الشاملة لمستوى {level} بمعدّل {percent}% على الأقل.",
+  "@badgeLevelHow": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "profilePlanTitle": "خطتي ومستواي",
+  "settingsTitle": "الإعدادات",
+  "motionTitle": "الحركات",
+  "motionSubtitle": "حركات التقدّم والمكافآت. أوقفها إن أردت شاشة أهدأ."
 }

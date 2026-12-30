@@ -1,23 +1,16 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
-import '../../models/day.dart';
 import '../../models/motivation.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
-import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/reward_motion.dart';
-
 import '../reading/reading_list_screen.dart';
 import '../vocabulary/review_screen.dart';
 import '../subscription/plus_gate.dart';
 import 'mistakes_screen.dart';
-
-String _shortDate(Day day) {
-  final [_, m, d] = '$day'.split('-');
-  return '$d/$m';
-}
+import 'progress_cards.dart';
 
 /// في الرئيسية: السلسلة (بطاقة بيضاء بلهب أحمر) ونقاط اليوم (بطاقة سوداء
 /// بأرقام ذهبية).
@@ -184,17 +177,26 @@ class WeeklyReportCard extends StatelessWidget {
             icon: Icons.calendar_month_outlined,
             title: context.l10n.weeklyTitle,
             subtitle: context.l10n.weeklyRange(
-              _shortDate(report.from),
-              _shortDate(report.to),
+              report.from.shortLabel,
+              report.to.shortLabel,
             ),
           ),
           const SizedBox(height: 12),
           if (report.isEmpty)
             Text(context.l10n.weeklyEmpty, style: textTheme.bodyMedium)
           else ...[
+            _row(context, context.l10n.weeklyXp, '${report.xp}', reward: true),
+            const SizedBox(height: 10),
+            WeekXpChart(
+              values: [
+                for (var i = 0; i < 7; i++)
+                  progress.xpOn(report.from.addDays(i)),
+              ],
+              today: report.to.daysSince(report.from),
+            ),
+            const SizedBox(height: 14),
             _row(context, context.l10n.weeklyLessons, '${report.lessons}'),
             _row(context, context.l10n.weeklyWords, '${report.words}'),
-            _row(context, context.l10n.weeklyXp, '${report.xp}', reward: true),
             _row(
               context,
               context.l10n.weeklyActiveDays,
@@ -272,166 +274,6 @@ class WeeklyReportCard extends StatelessWidget {
       case Skill.reading:
         ReadingListScreen.open(context, level);
     }
-  }
-}
-
-/// في «تقدّمي»: الشارات في عمودين. المحصّلة بالأحمر والذهبي، والمقفولة
-/// بالرمادي مع قفل.
-class BadgesCard extends StatelessWidget {
-  const BadgesCard({super.key});
-
-  static IconData _icon(AchievementIcon icon) => switch (icon) {
-    AchievementIcon.lesson => Icons.play_arrow_rounded,
-    AchievementIcon.streak => Icons.local_fire_department,
-    AchievementIcon.words => Icons.menu_book_outlined,
-    AchievementIcon.level => Icons.workspace_premium,
-    AchievementIcon.reading => Icons.description_outlined,
-  };
-
-  @override
-  Widget build(BuildContext context) {
-    final progress = ProgressScope.of(context);
-    final badges = progress.achievements;
-    return AppCard(
-      key: const ValueKey('badges'),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          CardTitle(
-            icon: Icons.emoji_events_outlined,
-            title: context.l10n.badgesTitle(
-              progress.earnedBadgeCount,
-              badges.length,
-            ),
-          ),
-          const SizedBox(height: 14),
-          LayoutBuilder(
-            builder: (context, constraints) {
-              // عمودين، ولا عمود واحد في الشاشات الضيّقة برشا.
-              final columns = constraints.maxWidth >= 300 ? 2 : 1;
-              const gap = 10.0;
-              final width =
-                  (constraints.maxWidth - gap * (columns - 1)) / columns;
-              return Wrap(
-                spacing: gap,
-                runSpacing: gap,
-                children: [
-                  for (final (i, b) in badges.indexed)
-                    SizedBox(
-                      width: width,
-                      child: _BadgeTile(
-                        key: ValueKey('badge-${b.id}'),
-                        badge: b,
-                        icon: _icon(b.icon),
-                        on: progress.achievedOn(b),
-                        // الأحمر والذهبي بالتداول.
-                        gold: i.isEven,
-                      ),
-                    ),
-                ],
-              );
-            },
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _BadgeTile extends StatelessWidget {
-  const _BadgeTile({
-    super.key,
-    required this.badge,
-    required this.icon,
-    required this.on,
-    required this.gold,
-  });
-
-  final Achievement badge;
-  final IconData icon;
-  final Day? on;
-  final bool gold;
-
-  @override
-  Widget build(BuildContext context) {
-    final earned = on != null;
-    final (Color bg, Color fg) = !earned
-        ? (AppColors.neutralGray, AppColors.locked)
-        : gold
-        ? (AppColors.gold, AppColors.black)
-        : (AppColors.red, AppColors.white);
-    // شارة المستوى: رمز المستوى عوض الأيقونة.
-    final level = badge.id.startsWith('level-')
-        ? badge.id.substring('level-'.length)
-        : null;
-    return Tooltip(
-      message: earned
-          ? context.l10n.badgeEarnedOn(
-              context.l10n.badgeDescription(badge),
-              _shortDate(on!),
-            )
-          : context.l10n.badgeDescription(badge),
-      child: Container(
-        // تكبر مع النص: ما نقصّوش اسم طويل ولا خط مكبّر.
-        constraints: const BoxConstraints(minHeight: 48),
-        decoration: BoxDecoration(
-          color: earned ? AppColors.surface : AppColors.lightGray,
-          borderRadius: AppRadius.tileAll,
-          border: Border.all(color: AppColors.divider),
-        ),
-        clipBehavior: Clip.antiAlias,
-        child: IntrinsicHeight(
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Container(
-                width: 52,
-                color: bg,
-                alignment: Alignment.center,
-                child: level != null
-                    ? Text(
-                        level,
-                        textDirection: TextDirection.ltr,
-                        style: TextStyle(
-                          color: fg,
-                          fontWeight: FontWeight.w700,
-                          fontSize: 18,
-                        ),
-                      )
-                    : Icon(icon, color: fg, size: 24),
-              ),
-              const SizedBox(width: 10),
-              Expanded(
-                child: Container(
-                  alignment: AlignmentDirectional.centerStart,
-                  padding: const EdgeInsets.symmetric(vertical: 4),
-                  child: Text(
-                    context.l10n.badgeTitle(badge),
-                    style: TextStyle(
-                      height: 1.15,
-                      fontWeight: FontWeight.w700,
-                      color: earned
-                          ? AppColors.textPrimary
-                          : AppColors.textSecondary,
-                    ),
-                  ),
-                ),
-              ),
-              if (!earned)
-                Padding(
-                  padding: const EdgeInsetsDirectional.only(end: 10),
-                  child: Icon(
-                    Icons.lock_outline,
-                    size: 20,
-                    color: AppColors.locked,
-                    semanticLabel: context.l10n.locked,
-                  ),
-                ),
-            ],
-          ),
-        ),
-      ),
-    );
   }
 }
 

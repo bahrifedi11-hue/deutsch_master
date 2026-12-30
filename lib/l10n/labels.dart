@@ -134,6 +134,26 @@ extension MotivationLabels on AppLocalizations {
     _ => badgeLevelTitle(_isolate(badge.levelCode ?? '')),
   };
 
+  /// كيفاش يربح شارة مقفولة.
+  String badgeHow(Achievement badge) => switch (badge.id) {
+    'first-lesson' => badgeFirstLessonHow,
+    'streak-7' => badgeStreak7How,
+    'streak-30' => badgeStreak30How,
+    'words-100' => badgeWords100How,
+    'words-500' => badgeWords500How,
+    'first-reading' => badgeFirstReadingHow,
+    _ => badgeLevelHow(_isolate(badge.levelCode ?? ''), levelAveragePercent),
+  };
+
+  String skillArea(SkillArea area) => switch (area) {
+    SkillArea.grammar => skillGrammar,
+    SkillArea.vocabulary => skillVocabulary,
+    SkillArea.listening => skillListening,
+    SkillArea.reading => skillReading,
+    SkillArea.writing => skillWriting,
+    SkillArea.conversation => skillConversation,
+  };
+
   String badgeDescription(Achievement badge) => switch (badge.id) {
     'first-lesson' => badgeFirstLessonDescription,
     'streak-7' => badgeStreak7Description,

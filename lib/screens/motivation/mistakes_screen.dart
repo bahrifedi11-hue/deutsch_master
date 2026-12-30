@@ -5,6 +5,10 @@ import '../../models/motivation.dart';
 import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../theme/app_tokens.dart';
+import '../../widgets/app_card.dart';
+import '../../widgets/brand.dart';
+import '../../widgets/skill_page.dart';
 import '../../widgets/step_layout.dart';
 import '../lesson/exercise_view.dart';
 import '../subscription/plus_gate.dart';
@@ -29,70 +33,117 @@ class MistakesScreen extends StatelessWidget {
       byLesson.putIfAbsent(m.lessonId, () => []).add(m);
     }
     return Scaffold(
-      appBar: AppBar(title: Text(context.l10n.mistakesTitle)),
+      appBar: SkillAppBar(title: Text(context.l10n.mistakesTitle)),
       body: mistakes.isEmpty && closed.isEmpty
           ? Center(
-              child: Padding(
+              child: SingleChildScrollView(
                 padding: const EdgeInsets.all(32),
-                child: Text(
-                  context.l10n.mistakesEmpty,
-                  key: const ValueKey('mistakes-empty'),
-                  textAlign: TextAlign.center,
-                  style: textTheme.bodyLarge,
+                child: Column(
+                  children: [
+                    const IconBubble(
+                      icon: Icons.done_all,
+                      background: AppColors.correctSoft,
+                      foreground: AppColors.correct,
+                      size: 80,
+                    ),
+                    const SizedBox(height: 16),
+                    Text(
+                      context.l10n.mistakesEmpty,
+                      key: const ValueKey('mistakes-empty'),
+                      textAlign: TextAlign.center,
+                      style: textTheme.bodyLarge,
+                    ),
+                  ],
                 ),
               ),
             )
           : ListView(
               // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
-              padding: EdgeInsets.fromLTRB(
-                20,
-                8,
-                20,
-                24 + MediaQuery.paddingOf(context).bottom,
+              padding: EdgeInsets.only(
+                bottom: 24 + MediaQuery.paddingOf(context).bottom,
               ),
               children: [
-                Text(context.l10n.mistakesRule, style: textTheme.bodyMedium),
-                const SizedBox(height: 12),
-                if (closed.isNotEmpty) ...[
-                  PlusNeededCard.level(
-                    mistakeLevel(closed.first),
-                    key: const ValueKey('mistakes-closed'),
-                  ),
-                  const SizedBox(height: 12),
-                ],
-                if (mistakes.isNotEmpty)
-                  FilledButton.icon(
-                    key: const ValueKey('mistakes-practice'),
-                    onPressed: () => Navigator.of(context).push(
-                      MaterialPageRoute<void>(
-                        builder: (_) => SecureScreen(
-                          child: _MistakesPractice(mistakes: mistakes),
+                BrandPanel(
+                  padding: const EdgeInsets.fromLTRB(20, 8, 20, 40),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Row(
+                        children: [
+                          const IconBubble(icon: Icons.edit_note, size: 52),
+                          const SizedBox(width: 14),
+                          Expanded(
+                            child: Text(
+                              context.l10n.mistakesToReview(
+                                context.l10n.countQuestions(mistakes.length),
+                              ),
+                              style: textTheme.titleLarge?.copyWith(
+                                color: AppColors.rewardOnDark,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 10),
+                      Text(
+                        context.l10n.mistakesRule,
+                        style: textTheme.bodyMedium?.copyWith(
+                          color: AppColors.onDarkMuted,
                         ),
                       ),
-                    ),
-                    icon: const Icon(Icons.replay),
-                    label: Text(context.l10n.mistakesPractice(mistakes.length)),
+                    ],
                   ),
+                ),
                 const SizedBox(height: 16),
-                for (final e in byLesson.entries)
-                  Card(
-                    child: ListTile(
+                for (final child in [
+                  if (closed.isNotEmpty) ...[
+                    PlusNeededCard.level(
+                      mistakeLevel(closed.first),
+                      key: const ValueKey('mistakes-closed'),
+                    ),
+                    const SizedBox(height: 12),
+                  ],
+                  if (mistakes.isNotEmpty)
+                    FilledButton.icon(
+                      key: const ValueKey('mistakes-practice'),
+                      onPressed: () => Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) => SecureScreen(
+                            child: _MistakesPractice(mistakes: mistakes),
+                          ),
+                        ),
+                      ),
+                      icon: const Icon(Icons.replay),
+                      label: Text(
+                        context.l10n.mistakesPractice(mistakes.length),
+                      ),
+                    ),
+                  const SizedBox(height: 4),
+                  for (final e in byLesson.entries) ...[
+                    const SizedBox(height: 12),
+                    AppCard(
                       key: ValueKey('mistakes-lesson-${e.key}'),
-                      leading: const Icon(
-                        Icons.menu_book_outlined,
-                        color: AppColors.primary,
-                      ),
-                      title: Text(
-                        progress.mistakeLesson(e.value.first)?.title ??
+                      child: CardTitle(
+                        icon: Icons.menu_book_outlined,
+                        title:
+                            progress.mistakeLesson(e.value.first)?.title ??
                             context.l10n.lessonFallback,
-                      ),
-                      subtitle: Text(
-                        context.l10n.mistakesLessonLine(
+                        subtitle: context.l10n.mistakesLessonLine(
                           context.l10n.countQuestions(e.value.length),
                           e.value.where((m) => m.correctDays.isNotEmpty).length,
                         ),
+                        trailing: LevelCodeBadge(
+                          code: mistakeLevel(e.value.first),
+                        ),
                       ),
                     ),
+                  ],
+                ])
+                  Padding(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: AppSpacing.pageHorizontal,
+                    ),
+                    child: child,
                   ),
               ],
             ),
@@ -118,12 +169,9 @@ class _MistakesPracticeState extends State<_MistakesPractice> {
     final total = widget.mistakes.length;
     final done = _index >= total;
     return Scaffold(
-      appBar: AppBar(
+      appBar: SkillAppBar(
         title: Text(context.l10n.mistakesPracticeTitle),
-        bottom: PreferredSize(
-          preferredSize: const Size.fromHeight(6),
-          child: LinearProgressIndicator(value: _index / total, minHeight: 6),
-        ),
+        progress: _index / total,
       ),
       body: done
           ? StepLayout(
@@ -136,10 +184,11 @@ class _MistakesPracticeState extends State<_MistakesPractice> {
               child: Column(
                 children: [
                   const SizedBox(height: 24),
-                  const Icon(
-                    Icons.check_circle_outline,
-                    size: 64,
-                    color: AppColors.correct,
+                  const IconBubble(
+                    icon: Icons.done_all,
+                    background: AppColors.correctSoft,
+                    foreground: AppColors.correct,
+                    size: 80,
                   ),
                   const SizedBox(height: 12),
                   Text(

@@ -17,6 +17,11 @@ class Day implements Comparable<Day> {
   /// يوم الأسبوع بـ [DateTime.weekday] (1 = الاثنين).
   int get weekday => _utc.weekday;
 
+  /// «03/12».
+  String get shortLabel =>
+      '${_utc.day.toString().padLeft(2, '0')}/'
+      '${_utc.month.toString().padLeft(2, '0')}';
+
   int daysSince(Day other) => _utc.difference(other._utc).inDays;
 
   @override

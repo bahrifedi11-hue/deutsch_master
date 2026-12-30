@@ -1151,6 +1151,71 @@ class ProgressController extends ChangeNotifier {
   int get earnedBadgeCount =>
       achievements.where((b) => _motivation.badges.containsKey(b.id)).length;
 
+  /// وين وصل في شارة مقفولة تتعدّ (الأيام، الكلمات، امتحانات المستوى)، ولا
+  /// null كان ما عندها ما يتعدّ.
+  ({int done, int total})? badgeProgress(Achievement badge) {
+    ({int done, int total}) of(int done, int total) =>
+        (done: min(done, total), total: total);
+    return switch (badge.id) {
+      'streak-7' => of(streak, 7),
+      'streak-30' => of(streak, 30),
+      'words-100' => of(learnedWordCount, 100),
+      'words-500' => of(learnedWordCount, 500),
+      _ => switch (_level(badge.levelCode ?? '')) {
+        final level? => of(
+          levelStanding(level).passedCount,
+          levelExamsPerLevel,
+        ),
+        null => null,
+      },
+    };
+  }
+
+  /// الدروس المكتملة، في المستويات الكل.
+  int get completedLessonCount =>
+      _levels.fold(0, (sum, l) => sum + l.lessons.where(isCompleted).length);
+
+  /// قدّاش كمل من كل مهارة في [level]. المهارة اللي ما عندهاش محتوى في
+  /// المستوى (المحادثة في A0) ما تدخلش.
+  List<SkillProgress> skillProgress(LevelDefinition level) {
+    final code = level.code;
+    return [
+      for (final (area, done, total) in [
+        (
+          SkillArea.grammar,
+          level.lessons
+              .where(
+                (l) => isCompleted(l) || track(l, LessonPart.grammar).passed,
+              )
+              .length,
+          level.lessons.length,
+        ),
+        (
+          SkillArea.vocabulary,
+          learnedWords(level).length,
+          level.lessons.fold(0, (sum, l) => sum + l.words.length),
+        ),
+        (SkillArea.listening, listeningDone(code), listeningFor(code).length),
+        (
+          SkillArea.reading,
+          level.readings.where(isReadingPassed).length,
+          level.readings.length,
+        ),
+        (
+          SkillArea.writing,
+          writingDone(code),
+          writingParts(code).fold(0, (sum, p) => sum + p.units.length),
+        ),
+        (
+          SkillArea.conversation,
+          conversationsDone(code),
+          conversationsFor(code).length,
+        ),
+      ])
+        if (total > 0) (area: area, done: done, total: total),
+    ];
+  }
+
   /// كلمات الدروس اللي نجح في مفرداتها، في المستويات الكل.
   int get learnedWordCount =>
       _levels.fold(0, (sum, l) => sum + learnedWords(l).length);

@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/lessons/a0_alphabet.dart';
 import 'package:deutsch_master/data/lessons/a0_greetings.dart';
@@ -392,8 +394,8 @@ void main() {
       await c.recordAnswer(a0Alphabet, grammar, exercise, correct: false);
       await tester.tap(find.text(arL10n.navProgress));
       await tester.pumpAndSettle();
+      await scrollTo(tester, find.byKey(const ValueKey('weekly-report')));
       expect(find.byKey(const ValueKey('weekly-report')), findsOneWidget);
-      expect(find.byKey(const ValueKey('badges')), findsOneWidget);
 
       await scrollTo(tester, find.byKey(const ValueKey('mistakes-tile')));
       await tapVisible(tester, find.byKey(const ValueKey('mistakes-tile')));
@@ -407,6 +409,65 @@ void main() {
       expect(c.mistakes.single.correctDays, hasLength(1));
       await tapVisible(tester, find.byKey(const ValueKey('mistakes-done')));
       expect(find.byKey(const ValueKey('mistakes-practice')), findsOneWidget);
+    });
+
+    testWidgets('«تقدّمي»: الرحلة، رسم الأسبوع، المهارات، والشارات', (
+      tester,
+    ) async {
+      final c = await pumpApp(tester, {
+        'placement.level': 'A1',
+        'progress.completed_lessons': ['a1-01-numbers'],
+        'motivation': jsonEncode({
+          'xp': {'2026-12-01': 60, '2026-12-03': 25},
+          'active': ['2026-12-01', '2026-12-02', '2026-12-03'],
+          'badges': {'first-lesson': '2026-12-01'},
+        }),
+      });
+      await tester.tap(find.text(arL10n.navProgress));
+      await tester.pumpAndSettle();
+      Finder key(String k) => find.byKey(ValueKey(k));
+      Finder inside(String k, String text) =>
+          find.descendant(of: key(k), matching: find.textContaining(text));
+
+      expect(inside('progress-journey', arL10n.journeyTravel), findsOneWidget);
+      expect(inside('progress-journey', '1/35'), findsOneWidget);
+
+      // الثلاثاء (أحسن نهار) واليوم برقمهم؛ الجمعة مازالت.
+      await scrollTo(tester, key('week-xp-1'));
+      expect(inside('week-xp-1', '60'), findsOneWidget);
+      expect(inside('week-xp-3', '25'), findsOneWidget);
+      double bar(int i) => tester
+          .getSize(
+            find.descendant(
+              of: key('week-xp-$i'),
+              matching: find.byType(TweenAnimationBuilder<double>),
+            ),
+          )
+          .height;
+      expect(bar(1), greaterThan(bar(3)));
+      expect(bar(4), 0);
+      await tapVisible(tester, key('week-xp-1'));
+      expect(
+        find.text(arL10n.weeklyChartDay(arL10n.weekdayTuesday, 60)),
+        findsOneWidget,
+      );
+      await tester.pumpAndSettle(const Duration(seconds: 3));
+
+      await scrollTo(tester, key('skill-conversation'));
+      expect(inside('skill-grammar', '1 / 35'), findsOneWidget);
+      expect(inside('skill-vocabulary', '23 / 805'), findsOneWidget);
+
+      await scrollTo(tester, key('badge-streak-7'));
+      expect(inside('badge-first-lesson', '01/12'), findsOneWidget);
+      expect(inside('badge-streak-7', arL10n.badgeStreak7How), findsOneWidget);
+      expect(inside('badge-streak-7', '3 / 7'), findsOneWidget);
+      expect(c.badgeProgress(c.achievements.first), isNull);
+      // A0: ما فيهش استماع ولا كتابة ولا محادثة.
+      expect(c.skillProgress(c.levelDefinitions.first).map((s) => s.area), [
+        SkillArea.grammar,
+        SkillArea.vocabulary,
+        SkillArea.reading,
+      ]);
     });
   });
 }

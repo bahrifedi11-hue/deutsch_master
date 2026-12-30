@@ -38,6 +38,19 @@ abstract final class Xp {
 /// المهارات في تقرير الأسبوع. الأسماء في `ModelLabels.skill`.
 enum Skill { grammar, vocabulary, reading, listening }
 
+/// المهارات في «تقدّم كل مهارة». الأسماء في `ModelLabels.skillArea`.
+enum SkillArea {
+  grammar,
+  vocabulary,
+  listening,
+  reading,
+  writing,
+  conversation,
+}
+
+/// قدّاش كمل في مهارة من محتوى مستوى. ما فماش عدّاد محفوظ: من التقدّم برك.
+typedef SkillProgress = ({SkillArea area, int done, int total});
+
 /// إجابات صحيحة من مجموع.
 class Tally {
   const Tally(this.correct, this.total);

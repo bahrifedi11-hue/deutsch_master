@@ -6241,6 +6241,132 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'إجابة نموذجية'**
   String get modelAnswer;
+
+  /// No description provided for @skillWriting.
+  ///
+  /// In ar, this message translates to:
+  /// **'الكتابة'**
+  String get skillWriting;
+
+  /// No description provided for @skillConversation.
+  ///
+  /// In ar, this message translates to:
+  /// **'المحادثة'**
+  String get skillConversation;
+
+  /// No description provided for @statsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإحصائيات'**
+  String get statsTitle;
+
+  /// No description provided for @statTotalXp.
+  ///
+  /// In ar, this message translates to:
+  /// **'مجموع نقاط XP'**
+  String get statTotalXp;
+
+  /// No description provided for @statStreak.
+  ///
+  /// In ar, this message translates to:
+  /// **'أيام السلسلة'**
+  String get statStreak;
+
+  /// No description provided for @statLessons.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدروس المكتملة'**
+  String get statLessons;
+
+  /// No description provided for @statWords.
+  ///
+  /// In ar, this message translates to:
+  /// **'الكلمات التي تعلّمتها'**
+  String get statWords;
+
+  /// No description provided for @weeklyChartDay.
+  ///
+  /// In ar, this message translates to:
+  /// **'{day}: {xp} XP'**
+  String weeklyChartDay(String day, int xp);
+
+  /// No description provided for @skillsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقدّم كل مهارة'**
+  String get skillsTitle;
+
+  /// No description provided for @skillsSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'ما أكملته في مستوى {level}'**
+  String skillsSubtitle(String level);
+
+  /// No description provided for @badgeFirstLessonHow.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكمل درسك الأول.'**
+  String get badgeFirstLessonHow;
+
+  /// No description provided for @badgeStreak7How.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّم 7 أيام متتالية.'**
+  String get badgeStreak7How;
+
+  /// No description provided for @badgeStreak30How.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّم 30 يوماً متتالية.'**
+  String get badgeStreak30How;
+
+  /// No description provided for @badgeWords100How.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّم 100 كلمة من مفردات الدروس.'**
+  String get badgeWords100How;
+
+  /// No description provided for @badgeWords500How.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّم 500 كلمة من مفردات الدروس.'**
+  String get badgeWords500How;
+
+  /// No description provided for @badgeFirstReadingHow.
+  ///
+  /// In ar, this message translates to:
+  /// **'اقرأ نصاً وانجح في أسئلته.'**
+  String get badgeFirstReadingHow;
+
+  /// No description provided for @badgeLevelHow.
+  ///
+  /// In ar, this message translates to:
+  /// **'انجح في كل الامتحانات الشاملة لمستوى {level} بمعدّل {percent}% على الأقل.'**
+  String badgeLevelHow(String level, int percent);
+
+  /// No description provided for @profilePlanTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'خطتي ومستواي'**
+  String get profilePlanTitle;
+
+  /// No description provided for @settingsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإعدادات'**
+  String get settingsTitle;
+
+  /// No description provided for @motionTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الحركات'**
+  String get motionTitle;
+
+  /// No description provided for @motionSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'حركات التقدّم والمكافآت. أوقفها إن أردت شاشة أهدأ.'**
+  String get motionSubtitle;
 }
 
 class _AppLocalizationsDelegate

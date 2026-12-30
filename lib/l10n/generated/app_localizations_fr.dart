@@ -4245,4 +4245,74 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get modelAnswer => 'Réponse modèle';
+
+  @override
+  String get skillWriting => 'Écriture';
+
+  @override
+  String get skillConversation => 'Conversation';
+
+  @override
+  String get statsTitle => 'Statistiques';
+
+  @override
+  String get statTotalXp => 'Total des points XP';
+
+  @override
+  String get statStreak => 'Jours de la série';
+
+  @override
+  String get statLessons => 'Leçons terminées';
+
+  @override
+  String get statWords => 'Mots appris';
+
+  @override
+  String weeklyChartDay(String day, int xp) {
+    return '$day : $xp XP';
+  }
+
+  @override
+  String get skillsTitle => 'Progression par compétence';
+
+  @override
+  String skillsSubtitle(String level) {
+    return 'Ce que tu as terminé au niveau $level';
+  }
+
+  @override
+  String get badgeFirstLessonHow => 'Termine ta première leçon.';
+
+  @override
+  String get badgeStreak7How => 'Apprends 7 jours d’affilée.';
+
+  @override
+  String get badgeStreak30How => 'Apprends 30 jours d’affilée.';
+
+  @override
+  String get badgeWords100How => 'Apprends 100 mots dans les leçons.';
+
+  @override
+  String get badgeWords500How => 'Apprends 500 mots dans les leçons.';
+
+  @override
+  String get badgeFirstReadingHow => 'Lis un texte et réussis ses questions.';
+
+  @override
+  String badgeLevelHow(String level, int percent) {
+    return 'Réussis tous les examens de niveau $level avec une moyenne d’au moins $percent %.';
+  }
+
+  @override
+  String get profilePlanTitle => 'Mon programme et mon niveau';
+
+  @override
+  String get settingsTitle => 'Réglages';
+
+  @override
+  String get motionTitle => 'Animations';
+
+  @override
+  String get motionSubtitle =>
+      'Les animations de progression et de récompense. Désactive-les pour un écran plus calme.';
 }

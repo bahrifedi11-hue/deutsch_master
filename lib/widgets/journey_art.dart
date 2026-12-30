@@ -66,9 +66,12 @@ class JourneyBackdrop extends StatelessWidget {
 
 /// لافتة المرحلة فوق المستوى: المشهد، و«المرحلة 2 من 6»، واسمها ووصفها.
 class JourneyStageBanner extends StatelessWidget {
-  const JourneyStageBanner({super.key, required this.levelCode});
+  const JourneyStageBanner({super.key, required this.levelCode, this.footer});
 
   final String levelCode;
+
+  /// تحت الوصف (التقدّم في «تقدّمي»).
+  final Widget? footer;
 
   @override
   Widget build(BuildContext context) {
@@ -113,6 +116,10 @@ class JourneyStageBanner extends StatelessWidget {
                     color: AppColors.onDarkMuted,
                   ),
                 ),
+                if (footer case final footer?) ...[
+                  const SizedBox(height: 14),
+                  footer,
+                ],
               ],
             ),
           ),

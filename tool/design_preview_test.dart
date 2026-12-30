@@ -19,6 +19,7 @@ import 'package:deutsch_master/screens/exams/exam_screen.dart';
 import 'package:deutsch_master/screens/lesson/exercise_view.dart';
 import 'package:deutsch_master/screens/journey/journey_arrival_screen.dart';
 import 'package:deutsch_master/screens/lesson/lesson_screen.dart';
+import 'package:deutsch_master/screens/motivation/mistakes_screen.dart';
 import 'package:deutsch_master/screens/onboarding/onboarding_screen.dart';
 import 'package:deutsch_master/screens/placement/placement_screen.dart';
 import 'package:deutsch_master/screens/conversation/conversation_list_screen.dart';
@@ -27,6 +28,7 @@ import 'package:deutsch_master/screens/lesson/quiz_screen.dart';
 import 'package:deutsch_master/screens/lesson/study_screen.dart';
 import 'package:deutsch_master/screens/listening/listening_list_screen.dart';
 import 'package:deutsch_master/screens/listening/listening_screen.dart';
+import 'package:deutsch_master/screens/profile/about_screen.dart';
 import 'package:deutsch_master/screens/reading/reading_list_screen.dart';
 import 'package:deutsch_master/screens/reading/reading_screen.dart';
 import 'package:deutsch_master/screens/vocabulary/review_screen.dart';
@@ -264,6 +266,38 @@ void main() {
         await tester.pumpAndSettle();
       }
       c.developerMode = false;
+    });
+  }
+
+  // «تقدّمي» و«حسابي» كاملين، والدفتر (المرحلة 8).
+  for (final language in AppLanguage.values) {
+    _shot('profile-${language.code}', (tester) async {
+      final code = language.code;
+      final c = await _open(tester, language: language);
+      final lesson = c.levelDefinitions[1].lessons.first;
+      for (final e in lesson.exercises.take(3)) {
+        await c.recordAnswer(lesson, LessonPart.grammar, e, correct: false);
+      }
+      final context = tester.element(find.byType(AppNavBar));
+      final tabs = tester.widget<AppNavBar>(find.byType(AppNavBar)).items;
+      tester.view.physicalSize = const Size(1080, 8400);
+      for (final i in [3, 4]) {
+        await tester.tap(find.text(tabs[i].label).last);
+        await tester.pumpAndSettle();
+        await shoot(tester, 'p8-$code-tab$i');
+      }
+      tester.view.physicalSize = const Size(1080, 2400);
+      final screens = <String, Future<void> Function()>{
+        'mistakes': () => MistakesScreen.open(context),
+        'about': () => AboutScreen.open(context),
+      };
+      for (final MapEntry(key: name, value: open) in screens.entries) {
+        unawaited(open());
+        await tester.pumpAndSettle();
+        await shoot(tester, 'p8-$code-$name');
+        Navigator.of(context).pop();
+        await tester.pumpAndSettle();
+      }
     });
   }
 
