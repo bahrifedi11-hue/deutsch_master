@@ -1,10 +1,13 @@
-// سياسة الخصوصية: docs/play_store/privacy_policy.md هو المصدر الوحيد،
-// ومنو تتولّد صفحة الويب والنسخة النصية (Google Sites)، بالثلاث لغات.
+// سياسة الخصوصية: privacy_policy.md هو المصدر الوحيد في كل مجلّد، ومنو
+// تتولّد صفحة الويب والنسخة النصية (Google Sites)، بالثلاث لغات.
 import 'dart:convert';
 
-const privacySource = 'docs/play_store/privacy_policy.md';
-const privacyHtml = 'docs/play_store/privacy.html';
-const privacyText = 'docs/play_store/privacy_for_sites.txt';
+/// نسخة الحسابات، والنسخة الأولى للمجرّبين (بلا حسابات).
+const privacyFolders = ['docs/play_store', 'docs/play_store/first_version'];
+
+String privacySource(String folder) => '$folder/privacy_policy.md';
+String privacyHtml(String folder) => '$folder/privacy.html';
+String privacyText(String folder) => '$folder/privacy_for_sites.txt';
 
 const _languages = [('ar', 'العربية'), ('fr', 'Français'), ('en', 'English')];
 
