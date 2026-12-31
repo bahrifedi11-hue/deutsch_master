@@ -15,6 +15,11 @@ if (keystorePropertiesFile.exists()) {
     keystoreProperties.load(FileInputStream(keystorePropertiesFile))
 }
 
+// «DM Preview» (tool/build_preview.ps1): نسخة release كيف متاع المجرّبين، باسم
+// ومعرّف آخرين برك، باش تتركّب حذا النسخة العادية. مطفية من الأصل: نسخة
+// المتجر ما يتبدّل فيها شي.
+val isPreview = providers.gradleProperty("dmPreview").orNull == "true"
+
 android {
     namespace = "com.deutschmaster.deutsch_master"
     // flutter_local_notifications يحتاج compileSdk 37 على الأقل.
@@ -43,6 +48,11 @@ android {
         // flag during build.
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+        manifestPlaceholders["appLabel"] = "Deutsch Master"
+        if (isPreview) {
+            applicationIdSuffix = ".preview"
+            manifestPlaceholders["appLabel"] = "DM Preview"
+        }
     }
 
     signingConfigs {
@@ -63,6 +73,15 @@ android {
             } else {
                 signingConfigs.getByName("debug")
             }
+        }
+    }
+}
+
+// الـ .aab للمتجر برك: المعاينة ما تنجمش تترفع بالغلط.
+if (isPreview) {
+    tasks.configureEach {
+        if (name == "bundleRelease") {
+            doFirst { throw GradleException("DM Preview is an APK only: unset dmPreview to build the store bundle.") }
         }
     }
 }
