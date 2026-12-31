@@ -817,10 +817,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get soundSubtitle => 'نغمة قصيرة عند ربح نقاط أو الفوز.';
 
   @override
-  String get introTitle => 'مقدّمة التطبيق';
+  String get introTitle => 'شغّل المقدّمة عند الفتح';
 
   @override
-  String get introSubtitle => 'حركة قصيرة عند فتح التطبيق.';
+  String get introSubtitle => 'فيديو قصير بلا صوت كلّما فتحت التطبيق.';
 
   @override
   String get homeLevelMapTitle => 'خريطة الرحلة';

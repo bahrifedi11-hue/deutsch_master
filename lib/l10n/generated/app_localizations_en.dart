@@ -734,10 +734,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get soundSubtitle => 'A short tone when you earn points or win.';
 
   @override
-  String get introTitle => 'Opening animation';
+  String get introTitle => 'Play the intro on opening';
 
   @override
-  String get introSubtitle => 'A short animation when the app opens.';
+  String get introSubtitle =>
+      'A short silent video each time you open the app.';
 
   @override
   String get homeLevelMapTitle => 'Journey map';

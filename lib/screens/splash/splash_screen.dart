@@ -12,11 +12,11 @@ import '../../widgets/brand.dart';
 import 'journey_intro.dart';
 
 enum SplashMode {
-  /// أوّل فتحة، وبعد كل تحديث كبير، و«شاهد المقدّمة»: الفيديو
-  /// ([IntroVideo]) كان موجود، وإلا الرحلة ([JourneyIntro]) ومن بعد اللوغو.
+  /// أوّل فتحة، وبعد كل تحديث كبير، و«شاهد المقدّمة». كي الفيديو ما يخدمش:
+  /// الرحلة كاملة ([JourneyIntro]) ومن بعد اللوغو.
   full(SplashScreen.fullDuration),
 
-  /// الفتحات الجاية: اللوغو يتحرّك شوية.
+  /// الفتحات الجاية. كي الفيديو ما يخدمش: اللوغو يتحرّك شوية.
   short(SplashScreen.shortDuration),
 
   /// مطفية من «حسابي»: التطبيق في الحين.
@@ -24,13 +24,15 @@ enum SplashMode {
 
   const SplashMode(this.duration);
 
-  /// الوقت الكل، بالتلاشي في الآخر.
+  /// الوقت الكل بلا فيديو، بالتلاشي في الآخر.
   final Duration duration;
 }
 
 /// شاشة البداية المتحرّكة: تكمّل صورة النظام (نفس الشعار، نفس الحجم
-/// والبلاصة على الأسود)، ومن بعد اللوغو كامل و«Deutsch Master» و«Lerne
-/// Deutsch». وقت ثابت: ما تستنّى لا شبكة ولا تحميل، و«تخطَّ» ديما.
+/// والبلاصة على الأسود)، ومن بعد الفيديو ([IntroVideo]) في **كل فتحة**، ومن
+/// بعد التطبيق في الحين. كي الفيديو ما يخدمش: اللوغو كامل و«Deutsch Master»
+/// و«Lerne Deutsch» بوقت ثابت. ما تستنّى شبكة، و«تخطَّ» ديما، حتى والفيديو
+/// يتحمّل.
 ///
 /// كي الطالب منقّص الحركة في هاتفو: اللوغو واقف، ووقت أقصر.
 class SplashScreen extends StatefulWidget {
@@ -100,6 +102,7 @@ class _SplashScreenState extends State<SplashScreen>
   );
   final _skipped = Completer<void>();
   IntroVideo? _video;
+  bool _loading = false;
   bool _reduced = false;
   late final _exit = AnimationController(vsync: this);
   bool _started = false;
@@ -122,14 +125,19 @@ class _SplashScreenState extends State<SplashScreen>
       await Future.wait([
         precacheImage(const AssetImage(BrandAssets.logo), context),
         precacheImage(const AssetImage(BrandAssets.mark), context),
-        if (_mode == SplashMode.full && !reduced) _loadVideo(),
       ]);
     } finally {
       binding.allowFirstFrame();
     }
     if (!mounted) return;
-    if (_video case final video?) {
-      setState(() {});
+    if (!reduced) {
+      // الشعار في بلاصتو كيف في صورة النظام، و«تخطَّ» يخدم من توّا.
+      setState(() => _loading = true);
+      await Future.any([_loadVideo(), _skipped.future]);
+      if (!mounted) return;
+      setState(() => _loading = false);
+    }
+    if (_video case final video? when !_skipped.isCompleted) {
       try {
         await Future.any([
           video.play(sound: widget.child == null),
@@ -170,7 +178,8 @@ class _SplashScreenState extends State<SplashScreen>
 
   Future<void> _loadVideo() async {
     final video = await SplashScreen.loadVideo();
-    if (mounted) {
+    // تخطّاه وهو يتحمّل: ما عادش يلزم.
+    if (mounted && !_skipped.isCompleted) {
       _video = video;
     } else {
       await video?.dispose();
@@ -226,11 +235,20 @@ class _SplashScreenState extends State<SplashScreen>
           FadeTransition(
             opacity: ReverseAnimation(_exit),
             child: switch (_video) {
-              final video? => _SplashFrame(
+              final video? when !_loading => _SplashFrame(
                 onSkip: _skip,
                 children: [Positioned.fill(child: _VideoView(video))],
               ),
-              null => _view,
+              _ when _loading => _SplashFrame(
+                onSkip: _skip,
+                children: [
+                  SizedBox.square(
+                    dimension: SplashScreen.logoSize,
+                    child: _SplashView._mark(),
+                  ),
+                ],
+              ),
+              _ => _view,
             },
           ),
       ],

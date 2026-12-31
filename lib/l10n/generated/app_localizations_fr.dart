@@ -733,11 +733,11 @@ class AppLocalizationsFr extends AppLocalizations {
       'Un court signal quand tu gagnes des points ou un duel.';
 
   @override
-  String get introTitle => 'Animation d’ouverture';
+  String get introTitle => 'Lancer l’intro à l’ouverture';
 
   @override
   String get introSubtitle =>
-      'Une courte animation à l’ouverture de l’application.';
+      'Une courte vidéo sans son à chaque ouverture de l’application.';
 
   @override
   String get homeLevelMapTitle => 'La carte du voyage';

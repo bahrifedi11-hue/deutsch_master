@@ -1,5 +1,6 @@
-// المقدّمة المتحرّكة: كاملة في أوّل فتحة وبعد تحديث كبير، قصيرة من بعد،
-// «تخطَّ» ديما، تتطفى من «حسابي»، وتتعاود من «حول التطبيق».
+// المقدّمة: الفيديو في كل فتحة، بلا صوت. كي ما يخدمش: الرحلة كاملة في أوّل
+// فتحة وبعد تحديث كبير، وقصيرة من بعد. «تخطَّ» ديما، تتطفى من «حسابي»،
+// وتتعاود من «حول التطبيق».
 import 'dart:async';
 import 'dart:io';
 
@@ -72,6 +73,7 @@ Future<ProgressController> _start(
   await tester.runAsync(
     () => Future<void>.delayed(const Duration(milliseconds: 500)),
   );
+  await tester.pump();
   await tester.pump();
   return progress;
 }
@@ -188,21 +190,41 @@ void main() {
     expect(watch.hitTestable(), findsOneWidget);
   });
 
-  testWidgets('كي الفيديو موجود: بلاصة الرحلة، بلا صوت عند الفتح', (
+  testWidgets('الفيديو في كل فتحة، بلا صوت، ومن بعد التطبيق في الحين', (
     tester,
   ) async {
-    final video = _useVideo();
-    final progress = await _start(tester);
-    expect(find.byKey(const ValueKey('video')), findsOneWidget);
-    expect(journey, findsNothing);
-    expect(skip, findsOneWidget);
-    expect(video.sound, isFalse);
-    video.ended.complete();
-    await _untilGone(tester);
+    for (final saved in [const <String, Object>{}, _seen, _seen]) {
+      final video = _useVideo();
+      final progress = await _start(tester, saved: saved);
+      expect(find.byKey(const ValueKey('video')), findsOneWidget);
+      expect(journey, findsNothing);
+      expect(skip.hitTestable(), findsOneWidget);
+      expect(video.sound, isFalse);
+      expect(find.byType(AppNavBar), findsNothing);
+      video.ended.complete();
+      expect(await _untilGone(tester), lessThan(const Duration(seconds: 1)));
+      expect(find.byType(AppNavBar), findsOneWidget);
+      expect(progress.introSeen, isTrue);
+      await tester.pumpWidget(const SizedBox());
+      expect(video.disposed, isTrue);
+    }
+  });
+
+  testWidgets('«تخطَّ» يخدم حتى والفيديو يتحمّل', (tester) async {
+    final loading = Completer<IntroVideo?>();
+    SplashScreen.loadVideo = () => loading.future;
+    await _start(tester, saved: _seen);
+    expect(find.byKey(const ValueKey('video')), findsNothing);
+    expect(skip.hitTestable(), findsOneWidget);
+    await tester.tap(skip);
+    expect(await _untilGone(tester), lessThan(const Duration(seconds: 1)));
     expect(find.byType(AppNavBar), findsOneWidget);
-    expect(progress.introSeen, isTrue);
-    await tester.pumpWidget(const SizedBox());
-    expect(video.disposed, isTrue);
+    // وصل بعد ما تخطّاه: يتسكّر وما يتشغّلش.
+    final late = _FakeVideo();
+    loading.complete(late);
+    await tester.pump();
+    expect(late.disposed, isTrue);
+    expect(late.sound, isNull);
   });
 
   for (final (name, screen, padding) in [
@@ -284,15 +306,15 @@ void main() {
     expect((await _untilGone(tester)).inMilliseconds, greaterThan(4000));
   });
 
-  testWidgets('الفيديو يتخطّى، والفتحة العادية ما تحمّلوش', (tester) async {
+  testWidgets('الفيديو يتخطّى، وكي المقدّمة مطفية ما يتحمّلش', (tester) async {
     _useVideo();
     await _start(tester);
     await tester.tap(skip);
     expect(await _untilGone(tester), lessThan(const Duration(seconds: 1)));
     await tester.pumpWidget(const SizedBox());
     SplashScreen.loadVideo = () => fail('ما يلزمش يتحمّل');
-    await _start(tester, saved: _seen);
-    await _untilGone(tester);
+    await _start(tester, saved: {..._seen, 'settings.intro': false});
+    expect(find.byType(AppNavBar), findsOneWidget);
   });
 
   testWidgets('مطفية: التطبيق في الحين', (tester) async {
@@ -308,6 +330,8 @@ void main() {
     await tester.pumpAndSettle();
     final toggle = find.byKey(const ValueKey('intro-switch'));
     await scrollTo(tester, toggle);
+    expect(find.text('شغّل المقدّمة عند الفتح'), findsOneWidget);
+    expect(progress.introEnabled, isTrue);
     await tapVisible(tester, toggle);
     expect(progress.introEnabled, isFalse);
     expect(toggle, findsOneWidget);

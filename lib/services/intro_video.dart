@@ -4,7 +4,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:video_player/video_player.dart';
 
-/// فيديو المقدّمة، كان موجود: يعوّض الرحلة المرسومة بالكود.
+/// فيديو المقدّمة، في كل فتحة (`introEnabled`): يعوّض الرحلة المرسومة بالكود.
 abstract interface class IntroVideo {
   /// يتحطّ الملف هنا برك (المجلّد مسجّل في `pubspec.yaml`): بلا تبديل كود.
   static const asset = 'assets/Branding/intro.mp4';

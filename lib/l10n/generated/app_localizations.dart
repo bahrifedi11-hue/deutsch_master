@@ -694,13 +694,13 @@ abstract class AppLocalizations {
   /// No description provided for @introTitle.
   ///
   /// In ar, this message translates to:
-  /// **'مقدّمة التطبيق'**
+  /// **'شغّل المقدّمة عند الفتح'**
   String get introTitle;
 
   /// No description provided for @introSubtitle.
   ///
   /// In ar, this message translates to:
-  /// **'حركة قصيرة عند فتح التطبيق.'**
+  /// **'فيديو قصير بلا صوت كلّما فتحت التطبيق.'**
   String get introSubtitle;
 
   /// No description provided for @homeLevelMapTitle.
