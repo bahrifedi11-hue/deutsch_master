@@ -1,7 +1,8 @@
 import '../../models/reading.dart';
+import 'a0_short_readings.dart';
 
-/// نصوص القراءة لمستوى A0: نص بعد كل درس، من الأقصر للأطول. محتوى أصلي،
-/// والأسماء والأماكن خيالية.
+/// نصوص القراءة لمستوى A0: بعد كل درس نص طويل (من الأقصر للأطول) ونص قصير
+/// (`a0_short_readings.dart`). محتوى أصلي، والأسماء والأماكن خيالية.
 const a0Readings = <ReadingPassage>[
   ReadingPassage(
     id: 'a0-reading-01',
@@ -32,6 +33,7 @@ const a0Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a0Reading11,
   ReadingPassage(
     id: 'a0-reading-02',
     levelCode: 'A0',
@@ -67,6 +69,7 @@ const a0Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a0Reading12,
   ReadingPassage(
     id: 'a0-reading-03',
     levelCode: 'A0',
@@ -104,6 +107,7 @@ const a0Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a0Reading13,
   ReadingPassage(
     id: 'a0-reading-04',
     levelCode: 'A0',
@@ -139,6 +143,7 @@ const a0Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a0Reading14,
   ReadingPassage(
     id: 'a0-reading-05',
     levelCode: 'A0',
@@ -172,6 +177,7 @@ const a0Readings = <ReadingPassage>[
       ReadingTrueFalse(statement: 'Nadia malt sehr bunt.', answer: true),
     ],
   ),
+  a0Reading15,
   ReadingPassage(
     id: 'a0-reading-06',
     levelCode: 'A0',
@@ -205,6 +211,7 @@ const a0Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a0Reading16,
   ReadingPassage(
     id: 'a0-reading-07',
     levelCode: 'A0',
@@ -242,6 +249,7 @@ const a0Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a0Reading17,
   ReadingPassage(
     id: 'a0-reading-08',
     levelCode: 'A0',
@@ -279,6 +287,7 @@ const a0Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a0Reading18,
   ReadingPassage(
     id: 'a0-reading-09',
     levelCode: 'A0',
@@ -313,6 +322,7 @@ const a0Readings = <ReadingPassage>[
       ReadingTrueFalse(statement: 'Paul hat keinen Garten.', answer: false),
     ],
   ),
+  a0Reading19,
   ReadingPassage(
     id: 'a0-reading-10',
     levelCode: 'A0',
@@ -351,4 +361,6 @@ const a0Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a0Reading20,
+  a0Reading21,
 ];

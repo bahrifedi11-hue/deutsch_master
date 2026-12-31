@@ -5,10 +5,10 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'support/exam_words.dart';
 
-/// عدد نصوص القراءة في كل مستوى. من 21 لفوق: نصوص قصار متاع كل نهار
+/// عدد نصوص القراءة في كل مستوى. من 21 لفوق (من 11 في A0): نصوص قصار متاع كل نهار
 /// (`docs/daily_content_plan.md`).
 const readingsPerLevel = {
-  'A0': 10,
+  'A0': 21,
   'A1': 56,
   'A2': 70,
   'B1': 84,
@@ -20,7 +20,8 @@ String _normalize(String s) =>
     ' ${s.toLowerCase().replaceAll(RegExp(r"[^a-zäöüß0-9']+"), ' ').trim()} ';
 
 /// نص قصير متاع كل نهار: موش داخل في ترتيب الطول.
-bool _isShort(ReadingPassage r) => int.parse(r.id.split('-').last) > 20;
+bool _isShort(ReadingPassage r) =>
+    int.parse(r.id.split('-').last) > (r.levelCode == 'A0' ? 10 : 20);
 
 /// كيف [_normalize]، أما الحروف الكبيرة تقعد: الاسم بالألماني ديما بحرف كبير.
 String _cased(String s) =>
